@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "clip-monitor": {
+      "command": "node",
+      "args": ["server.mjs"],
+      "cwd": "./",
+      "env_vars": ["CLIP_MONITOR_KEY", "CLIP_MONITOR_URL", "CLIP_MONITOR_INTERVAL"]
+    }
+  }
+}

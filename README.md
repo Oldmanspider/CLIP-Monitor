@@ -1,5 +1,7 @@
 # CLIP Monitor
 
+**本分支包含 [Codex Windows 版 1.4](codex/README.md)**，提供独立悬浮窗、系统托盘和可选的随 Codex 启动功能。下载本分支后，请使用 `codex/` 子目录安装。下方发布包表格对应此前的 1.0.0 版本。
+
 在 **DeepSeek Harness（DSH）** 和 **Codex Desktop** 中查看本机 [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) 的 Codex 订阅额度。两端使用同一套计算逻辑，各自在本机独立运行，不需要共享账号或另建服务器。
 
 [下载发布版](https://github.com/Oldmanspider/CLIP-Monitor/releases) · [反馈问题](https://github.com/Oldmanspider/CLIP-Monitor/issues)

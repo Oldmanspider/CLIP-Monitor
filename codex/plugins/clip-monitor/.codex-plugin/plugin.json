@@ -1,0 +1,15 @@
+{
+  "name": "clip-monitor",
+  "version": "1.0.0",
+  "description": "只读查看本机 CLIP 的 Codex 账号池额度、消耗速度和预计恢复时间。",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CLIP Monitor",
+    "shortDescription": "查看 5 小时和每周剩余额度",
+    "developerName": "CLIP Monitor",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": ["打开 CLIP 额度面板。", "查询 CLIP 剩余额度和预计续航。"],
+    "brandColor": "#137962"
+  }
+}
