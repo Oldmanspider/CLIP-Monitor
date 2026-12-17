@@ -1,0 +1,20 @@
+{
+  "name": "@local/clip-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CLIP Monitor · 本机 Codex 额度与续航",
+  "repository": { "type": "git", "url": "git+https://github.com/Oldmanspider/CLIP-Monitor.git" },
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    ".": "./GitHub-root/index.js",
+    "./client": "./GitHub-root/client.js",
+    "./locale/*.json": "./GitHub-root/locale/*.json",
+    "./icon": "./GitHub-root/icon.svg"
+  },
+  "files": ["GitHub-root/index.js", "GitHub-root/client.js", "GitHub-root/core.mjs", "GitHub-root/monitor.mjs", "GitHub-root/locale/*.json", "GitHub-root/icon.svg", "cordis.patch.yml", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-conversation"] }
+  }
+}
