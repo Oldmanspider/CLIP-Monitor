@@ -1,0 +1,19 @@
+{
+  "name": "@local/clip-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CLIP Monitor · 本机 Codex 额度与续航",
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "monitor.mjs", "core.mjs", "locale/*.json", "icon.svg", "cordis.patch.yml", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-conversation"] }
+  }
+}

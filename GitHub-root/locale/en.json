@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CLIP Monitor",
+    "description": "Configure the local CLIProxyAPI v8 management key under Local connection. Open the floating pill to see Codex limits, resets, estimated runtime and separate alerts below 20%. CLIP queries the upstream usage service. Pseudonymous samples are kept for seven calendar days. Disabling stops polling. The monitor itself uses Chinese."
+  }
+}

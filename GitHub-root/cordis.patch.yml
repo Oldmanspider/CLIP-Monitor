@@ -1,0 +1,4 @@
+- insert:
+    - id: clip-monitor
+      name: '@local/clip-monitor'
+      config: {}
